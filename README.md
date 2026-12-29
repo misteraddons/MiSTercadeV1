@@ -1,4 +1,7 @@
 # MiSTercade
+
+> **Read-only since December 2026.** The maps, firmware and tools for MiSTercade V1 are now in [MiSTercade](https://github.com/misteraddons/MiSTercade). For setup, follow the [MiSTercade V1 guide](https://docs.misteraddons.com/products/mistercade/v1/). The map address below still works.
+
  MiSTer FPGA JAMMA adapter
 
 ## Installation
